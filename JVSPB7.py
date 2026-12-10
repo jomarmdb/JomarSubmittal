@@ -711,6 +711,15 @@ section[data-testid="stSidebar"] [data-testid="stLayoutWrapper"]:has(> .st-key-c
 section[data-testid="stSidebar"] .st-key-cart_footer {
     border-top: 1px solid #d3d3d3; padding-top: 0.8rem;
 }
+/* Clear All Files button color */
+.st-key-clear_all_files button {
+    background-color: #E0E0E0 !important;
+    color: white !important;
+}
+
+.st-key-clear_all_files button:hover {
+    background-color: #666666 !important;
+}
 /* Confirmation dialog: distinguish the destructive action from Cancel. */
 [data-testid="stDialog"] button[kind="primary"] {
     background-color: #BC141B !important;
@@ -798,7 +807,7 @@ with st.sidebar:
                         st.rerun()
 
     with st.container(key="cart_footer"):
-        if st.button("Clear All Files", use_container_width=True,
+        if st.button("Clear All Files", key="clear_all_files", use_container_width=True,
                      disabled=not (st.session_state.queue or st.session_state.uploads)):
             confirm_clear_all_files()
 
