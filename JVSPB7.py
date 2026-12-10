@@ -714,7 +714,7 @@ section[data-testid="stSidebar"] .st-key-cart_footer {
 /* Clear All Files button color */
 .st-key-clear_all_files button {
     background-color: #E0E0E0 !important;
-    color: white !important;
+    color: #333333 !important;
 }
 
 .st-key-clear_all_files button:hover {
