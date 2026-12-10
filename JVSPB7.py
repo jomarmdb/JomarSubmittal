@@ -719,6 +719,7 @@ section[data-testid="stSidebar"] .st-key-cart_footer {
 
 .st-key-clear_all_files button:hover {
     background-color: #666666 !important;
+    color: white !important;
 }
 /* Confirmation dialog: distinguish the destructive action from Cancel. */
 [data-testid="stDialog"] button[kind="primary"] {
